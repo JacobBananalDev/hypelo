@@ -24,7 +24,7 @@ Inspired by the developer experience of Vite, Hypelo aims to provide a unified d
 
 By embracing server-rendered HTML, native Go tooling, and minimal JavaScript, Hypelo aims to make web development simpler without sacrificing performance, flexibility, or developer experience.
 
-> **Project Status:** Hypelo is currently in early development and working toward its initial v0.1.0 release. Features and CLI commands described in this document represent the planned direction of the project.
+> **Project Status:** Hypelo is currently in early development and working toward its initial v0.1.0 release. The executable currently prints a startup message; the features and CLI commands described below are planned.
 
 ## Why Hypelo?
 
@@ -139,6 +139,19 @@ No additional development environment or external task runner is required.
 git clone https://github.com/JacobBananalDev/hypelo.git
 cd hypelo
 ```
+
+### Build and Run
+
+The executable entry point is `cmd/hypelo/main.go`. Run it directly or build a local executable using native Go tooling:
+
+```bash
+go run ./cmd/hypelo
+go build ./cmd/hypelo
+```
+
+The executable currently prints `Hello, Hypelo!`. Command parsing and dispatch are not yet implemented.
+
+See the [local validation commands](CONTRIBUTING.md#local-validation) for formatting, tests, and static analysis.
 
 ### Development Workflow
 

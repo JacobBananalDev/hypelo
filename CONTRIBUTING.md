@@ -178,7 +178,7 @@ Testing guidelines:
 
 ## Local Validation
 
-Once the Go module and source packages have been initialized, run the following commands before submitting code changes.
+Run the following commands before submitting code changes.
 
 ### Formatting
 

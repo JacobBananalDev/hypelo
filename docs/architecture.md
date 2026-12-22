@@ -101,6 +101,8 @@ Individual components provide functionality without being responsible for comman
 
 ## 5. Repository Structure
 
+The Go module and `cmd/hypelo/main.go` executable entry point are implemented. The executable currently prints `Hello, Hypelo!`; command parsing, dispatch, and the `internal/cli` package are planned.
+
 ### 5.1 Initial Structure
 
 The following structure represents the intended repository at the completion of v0.1.0.
@@ -213,7 +215,7 @@ Application functionality should not be implemented directly in `main.go`.
 
 ### 7.2 Command Dispatch
 
-Command parsing and dispatching are managed by `internal/cli`.
+Command parsing and dispatching are planned to be managed by `internal/cli`.
 
 ```text
 Command-line arguments

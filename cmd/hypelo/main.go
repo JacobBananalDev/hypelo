@@ -1,7 +1,15 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"os"
+
+	"github.com/JacobBananalDev/hypelo/internal/cli"
+)
 
 func main() {
-	fmt.Println("Hello, Hypelo!")
+	if err := cli.PrintHello(os.Stdout); err != nil {
+		fmt.Fprintln(os.Stderr, "hypelo:", err)
+		os.Exit(1)
+	}
 }
